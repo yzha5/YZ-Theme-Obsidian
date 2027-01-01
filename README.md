@@ -4,6 +4,12 @@
 
 ![YZ Theme screenshot](screenshot.png)
 
+## Screenshots
+
+| Dark (Neon) | Light (Cool White) |
+| --- | --- |
+| ![YZ Theme Dark](images/screenshot-dark-1600x900.png) | ![YZ Theme Light](images/screenshot-light-1600x900.png) |
+
 ## Features
 
 - **Dark / Light** — 暗色对应「YZ Theme Dark」霓虹版，亮色对应「YZ Theme Light」冷白版。

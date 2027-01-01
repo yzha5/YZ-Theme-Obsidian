@@ -1,0 +1,81 @@
+/* YZ Theme Dark Comfort 变体片段
+   安装：复制到 .obsidian/snippets/yz-comfort.css，
+   然后在「设置 → 外观 → CSS 代码片段」启用 yz-comfort。
+   色值对应 VS Code「YZ Theme Dark Comfort」。 */
+
+.theme-dark {
+	--yz-bg: #0B1424;
+	--yz-bg-alt: #101C30;
+	--yz-bg-chrome: #091020;
+	--yz-bg-panel: #0E192B;
+	--yz-bg-widget: #111F34;
+	--yz-border: #1C2E48;
+	--yz-border-hover: #253A57;
+	--yz-text: #D4E2F4;
+	--yz-text-muted: #9FB6D9;
+	--yz-text-faint: #7B93B5;
+	--yz-title: #D2E1F5;
+	--yz-accent: #FF6B81;
+	--yz-accent-hover: #FF8A9B;
+	--yz-red: #FF6B81;
+	--yz-green: #6EE7A0;
+	--yz-amber: #F2BE72;
+	--yz-sky: #6BC8F0;
+	--yz-gold: #F2D05B;
+	--yz-purple: #C4A4EC;
+	--yz-ice: #8FD4F0;
+	--yz-magenta: #F293C6;
+	--yz-teal: #6ED5C8;
+	--yz-error: #FF5C77;
+	--yz-selection: #243E60;
+	--yz-inline-code-bg: #C4A4EC1F;
+
+	--background-primary: var(--yz-bg);
+	--background-primary-alt: var(--yz-bg-alt);
+	--background-secondary: var(--yz-bg-chrome);
+	--background-secondary-alt: var(--yz-bg-panel);
+	--background-modifier-border: var(--yz-border);
+	--background-modifier-border-hover: var(--yz-border-hover);
+	--background-modifier-hover: #16253C;
+	--background-modifier-active-hover: var(--yz-selection);
+	--background-modifier-form-field: var(--yz-bg-widget);
+	--background-modifier-error: #FF5C771A;
+	--background-modifier-error-hover: #FF5C772B;
+	--background-modifier-success: #6EE7A01A;
+	--background-modifier-message: #122038;
+	--background-modifier-cover: #0B1424B0;
+
+	--interactive-normal: #15233A;
+	--interactive-hover: #1B304D;
+	--text-normal: var(--yz-text);
+	--text-muted: var(--yz-text-muted);
+	--text-faint: var(--yz-text-faint);
+	--text-accent: var(--yz-accent);
+	--text-accent-hover: var(--yz-accent-hover);
+	--text-on-accent: var(--yz-bg);
+	--text-selection: var(--yz-selection);
+	--text-highlight-bg: #F2BE7238;
+	--text-error: var(--yz-error);
+	--text-warning: var(--yz-amber);
+	--text-success: var(--yz-green);
+	--caret-color: var(--yz-accent);
+
+	--inline-code-color: var(--yz-purple);
+	--inline-code-background: var(--yz-inline-code-bg);
+	--code-background: var(--yz-bg-alt);
+	--code-foreground: var(--yz-text);
+	--code-block-background: var(--yz-bg-alt);
+	--link-color: var(--yz-sky);
+	--link-unresolved-color: var(--yz-amber);
+	--tag-background: #C4A4EC1F;
+	--tag-color: var(--yz-purple);
+	--titlebar-background: var(--yz-bg-chrome);
+	--titlebar-background-focused: var(--yz-bg-chrome);
+	--titlebar-text-color: var(--yz-title);
+	--status-bar-background: #122038;
+	--status-bar-text-color: #B2C6E0;
+	--ribbon-background: var(--yz-bg-chrome);
+	--ribbon-background-collapsed: var(--yz-bg-chrome);
+	--nav-background: var(--yz-bg-alt);
+	--sidebar-background: var(--yz-bg-alt);
+}
